@@ -1,0 +1,26 @@
+[
+  {"id": "fsr_001", "pipeline_id": "feature_store_refresh", "run_at": "2026-03-09T02:00:00Z", "status": "success", "duration_s": 138.2, "error_msg": null, "metadata": {"rows_processed": 48200, "source_table": "events_raw"}},
+  {"id": "fsr_002", "pipeline_id": "feature_store_refresh", "run_at": "2026-03-10T02:00:00Z", "status": "success", "duration_s": 141.8, "error_msg": null, "metadata": {"rows_processed": 49100, "source_table": "events_raw"}},
+  {"id": "fsr_003", "pipeline_id": "feature_store_refresh", "run_at": "2026-03-11T02:00:00Z", "status": "success", "duration_s": 143.5, "error_msg": null, "metadata": {"rows_processed": 47900, "source_table": "events_raw"}},
+  {"id": "fsr_004", "pipeline_id": "feature_store_refresh", "run_at": "2026-03-12T02:00:00Z", "status": "success", "duration_s": 139.1, "error_msg": null, "metadata": {"rows_processed": 50200, "source_table": "events_raw"}},
+  {"id": "fsr_005", "pipeline_id": "feature_store_refresh", "run_at": "2026-03-13T02:00:00Z", "status": "failure", "duration_s": 22.4, "error_msg": "Connection timeout: could not reach events_raw after 20s", "metadata": {"rows_processed": 0, "source_table": "events_raw"}},
+  {"id": "fsr_006", "pipeline_id": "feature_store_refresh", "run_at": "2026-03-14T02:00:00Z", "status": "success", "duration_s": 144.0, "error_msg": null, "metadata": {"rows_processed": 48800, "source_table": "events_raw"}},
+  {"id": "fsr_007", "pipeline_id": "feature_store_refresh", "run_at": "2026-03-15T02:00:00Z", "status": "success", "duration_s": 140.7, "error_msg": null, "metadata": {"rows_processed": 49400, "source_table": "events_raw"}},
+  {"id": "fsr_008", "pipeline_id": "feature_store_refresh", "run_at": "2026-03-16T02:00:00Z", "status": "success", "duration_s": 137.9, "error_msg": null, "metadata": {"rows_processed": 48700, "source_table": "events_raw"}},
+  {"id": "fsr_009", "pipeline_id": "feature_store_refresh", "run_at": "2026-03-17T02:00:00Z", "status": "success", "duration_s": 146.3, "error_msg": null, "metadata": {"rows_processed": 50100, "source_table": "events_raw"}},
+  {"id": "fsr_010", "pipeline_id": "feature_store_refresh", "run_at": "2026-03-18T02:00:00Z", "status": "success", "duration_s": 142.2, "error_msg": null, "metadata": {"rows_processed": 49800, "source_table": "events_raw"}},
+  {"id": "fsr_011", "pipeline_id": "feature_store_refresh", "run_at": "2026-03-19T02:00:00Z", "status": "success", "duration_s": 139.4, "error_msg": null, "metadata": {"rows_processed": 48500, "source_table": "events_raw"}},
+  {"id": "fsr_012", "pipeline_id": "feature_store_refresh", "run_at": "2026-03-20T02:00:00Z", "status": "success", "duration_s": 145.1, "error_msg": null, "metadata": {"rows_processed": 50300, "source_table": "events_raw"}},
+  {"id": "fsr_013", "pipeline_id": "feature_store_refresh", "run_at": "2026-03-21T02:00:00Z", "status": "success", "duration_s": 141.0, "error_msg": null, "metadata": {"rows_processed": 49200, "source_table": "events_raw"}},
+  {"id": "fsr_014", "pipeline_id": "feature_store_refresh", "run_at": "2026-03-22T02:00:00Z", "status": "success", "duration_s": 892.7, "error_msg": null, "metadata": {"rows_processed": 49600, "source_table": "events_raw"}},
+
+  {"id": "emb_001", "pipeline_id": "embedding_refresh", "run_at": "2026-03-18T03:00:00Z", "status": "success", "duration_s": 310.5, "error_msg": null, "metadata": {"vectors_written": 12800, "model": "text-embedding-3-small"}},
+  {"id": "emb_002", "pipeline_id": "embedding_refresh", "run_at": "2026-03-19T03:00:00Z", "status": "failure", "duration_s": 45.1, "error_msg": "Embedding API timeout after 45s", "metadata": {"vectors_written": 0, "model": "text-embedding-3-small"}},
+  {"id": "emb_003", "pipeline_id": "embedding_refresh", "run_at": "2026-03-20T03:00:00Z", "status": "failure", "duration_s": 22.3, "error_msg": "Connection refused: embedding service unavailable", "metadata": {"vectors_written": 0, "model": "text-embedding-3-small"}},
+  {"id": "emb_004", "pipeline_id": "embedding_refresh", "run_at": "2026-03-21T03:00:00Z", "status": "success", "duration_s": 318.2, "error_msg": null, "metadata": {"vectors_written": 12810, "model": "text-embedding-3-small"}},
+  {"id": "emb_005", "pipeline_id": "embedding_refresh", "run_at": "2026-03-22T03:00:00Z", "status": "failure", "duration_s": 31.4, "error_msg": "RateLimitError: quota exceeded for embedding API", "metadata": {"vectors_written": 0, "model": "text-embedding-3-small"}},
+
+  {"id": "eval_001", "pipeline_id": "model_eval", "run_at": "2026-03-02T06:00:00Z", "status": "success", "duration_s": 618.4, "error_msg": null, "metadata": {"model": "xgb-v2.1", "eval_dataset": "holdout_2026q1", "auc": 0.871}},
+  {"id": "eval_002", "pipeline_id": "model_eval", "run_at": "2026-03-09T06:00:00Z", "status": "success", "duration_s": 624.1, "error_msg": null, "metadata": {"model": "xgb-v2.1", "eval_dataset": "holdout_2026q1", "auc": 0.869}},
+  {"id": "eval_003", "pipeline_id": "model_eval", "run_at": "2026-03-16T06:00:00Z", "status": "success", "duration_s": 631.7, "error_msg": null, "metadata": {"model": "xgb-v2.1", "eval_dataset": "holdout_2026q1", "auc": 0.873}}
+]
